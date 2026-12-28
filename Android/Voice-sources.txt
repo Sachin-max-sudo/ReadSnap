@@ -1,0 +1,26 @@
+ReadSnap Android, version 1.3
+
+Neural speech uses sherpa-onnx 1.13.8, ONNX Runtime and eSpeak NG phonemization data. The Android JNI library and ONNX Runtime are bundled in the sherpa-onnx Android AAR. The voice data used for phonemization is from piper-tts 1.9.2. See the included notices and the corresponding upstream projects.
+
+https://github.com/k2-fsa/sherpa-onnx/tree/v1.13.8
+https://github.com/microsoft/onnxruntime
+https://github.com/espeak-ng/espeak-ng
+https://github.com/OHF-Voice/piper1-gpl
+
+Voice weights and configurations are from rhasspy/piper-voices revision 6992629d6fdfcf57cbf19cae34e747a532a390f6. Each model has its own card in assets/voices. The weights are unchanged. Model metadata and token lists were adapted for the local runtime. Five multi-character diphthong entries in Rohan are represented through their individual phonemes.
+
+https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/rohan/medium
+https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN/priyamvada/medium
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/lessac/medium
+
+Rohan uses the IndicTTS Hindi corpus. Priyamvada was trained by PravalX with AI4Bharat data whose model card references CC BY-NC-SA 4.0. Lessac uses Lessac Blizzard 2013 data. Consult the individual cards and upstream terms before redistributing or making a commercial release.
+
+ReadSnap pronunciation resources
+
+Dakshina.tsv is an adaptation of the Hindi lexicon and aligned tokens from the Dakshina dataset, Roark et al. (2020), Google Research, based on Wikipedia contributors. The local table is released under CC BY-SA 4.0. It ranks lowercase Roman spellings by observed counts and retains one Devanagari pronunciation per spelling.
+https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/google-research-datasets/dakshina
+Data mirror by Anvesh Lankala, revision e8f545e8e822c1e7e24f65d95d222dc61289c50d
+https://huggingface.co/datasets/Anvesh-Lankala/Copy_Dakshina_Google_research_dataset
+
+English.tsv is a derived pronunciation table from CMUdict (Python package cmudict 1.1.3). ARPAbet phonemes were mapped into approximate Devanagari syllables. See CMUDict.txt for copyright and redistribution terms. The two files can be regenerated using build_lexicon.py with the Hindi parquet folder and the output folder as arguments. Separate India.txt corrections are used for familiar local terms.

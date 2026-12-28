@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>ReadSnap</string>
+	<key>CFBundleExecutable</key>
+	<string>ReadSnap</string>
+	<key>CFBundleIconFile</key>
+	<string>ReadSnap.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.bolsnap.reader</string>
+	<key>CFBundleName</key>
+	<string>ReadSnap</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.4.1</string>
+	<key>CFBundleVersion</key>
+	<string>7</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.2</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>ReadSnap reads text in the area you select. Captures are processed on your Mac.</string>
+</dict>
+</plist>

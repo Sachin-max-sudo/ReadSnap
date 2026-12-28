@@ -1,0 +1,4 @@
+<resources>
+    <bool name="quick_supported">false</bool>
+    <string name="quick_description">ReadSnap takes one screenshot when you choose Select area or tap its shortcut. Circle text to hear it aloud. The image stays in memory on this phone. No continuous recording, microphone, tapping, typing or browsing your screen contents in the background. Auto-copy can be turned off in ReadSnap.</string>
+</resources>

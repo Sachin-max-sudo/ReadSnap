@@ -1,0 +1,51 @@
+name: Report a problem
+description: Tell us what went wrong with capture, recognition, speech or shortcuts.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Reports are public. Remove private text, account details and screenshots of conversations. Use sample text to reproduce the problem."
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [macOS, Windows, Android]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ReadSnap and operating system versions
+      placeholder: "ReadSnap 1.3 on Android 15"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected feature
+      options: [Screen selection, Text recognition, Speech or pronunciation, Shortcuts, Installation, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Select a voice.
+        2. Paste a short public example.
+        3. Press Speak.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: For speech problems, include the voice name and a short example.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true

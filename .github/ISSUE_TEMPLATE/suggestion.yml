@@ -1,0 +1,34 @@
+name: Suggest an improvement
+description: Share a feature idea or suggest a better pronunciation.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: "English, हिन्दी and Hinglish are welcome. This form is public. Please use invented examples."
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where would this help?
+      multiple: true
+      options: [macOS, Windows, Android, Documentation]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      placeholder: "I switch between Hindi notes and English emails throughout the day."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change?
+      placeholder: "Let me pin two favourite voices and switch between them with one tap."
+    validations:
+      required: true
+  - type: input
+    id: pronunciation
+    attributes:
+      label: Example word and preferred pronunciation
+      placeholder: "Pune → पुणे"

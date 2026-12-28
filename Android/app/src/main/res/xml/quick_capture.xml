@@ -1,0 +1,8 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/quick_description"
+    android:accessibilityFeedbackType="feedbackSpoken"
+    android:canTakeScreenshot="true"
+    android:canRetrieveWindowContent="false"
+    android:canPerformGestures="false"
+    android:canRequestFilterKeyEvents="false"
+    android:notificationTimeout="0" />
