@@ -6,6 +6,18 @@
 
 </div>
 
+## Download ReadSnap
+
+| Android 10+ | Windows 10 / 11 · x64 | macOS 15.2+ · Apple Silicon |
+| :--- | :--- | :--- |
+| **[Download APK · 1.3](https://github.com/Sachin-max-sudo/ReadSnap/releases/download/readsnap-desktop-mobile/ReadSnap-Android-1.3.apk)** | **[Download EXE · 1.2](https://github.com/Sachin-max-sudo/ReadSnap/releases/download/readsnap-desktop-mobile/ReadSnap-Windows-1.2-x64.exe)** | **[Download DMG · 2.4.1](https://github.com/Sachin-max-sudo/ReadSnap/releases/download/readsnap-desktop-mobile/ReadSnap-Mac-2.4.1-arm64.dmg)** |
+| Open the signed APK on your phone. | Run the portable app. | Drag ReadSnap into Applications. |
+
+[Release notes](https://github.com/Sachin-max-sudo/ReadSnap/releases/latest) · [SHA-256 checksums](https://github.com/Sachin-max-sudo/ReadSnap/releases/download/readsnap-desktop-mobile/SHA256SUMS.txt) · [All versions, including BolSnap](https://github.com/Sachin-max-sudo/ReadSnap/releases) · [Third-party notices](https://github.com/Sachin-max-sudo/ReadSnap/releases/download/readsnap-desktop-mobile/Third-Party-Notices.txt)
+
+> [!IMPORTANT]
+> The Windows executable is unsigned. The Mac build is ad-hoc signed and has no Apple notarization. Your operating system may block these downloads. Check the file against the published checksum before installation.
+
 ## From a screen selection to speech
 
 Select a paragraph in a PDF, a screenshot or a web page. ReadSnap recognises the words, shows editable text and reads it aloud. You can also paste text or open an image without sharing your screen.
@@ -19,7 +31,7 @@ Select a paragraph in a PDF, a screenshot or a web page. ReadSnap recognises the
 | [Windows](Windows/) | 1.2 · x64 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>2</kbd> | Reader dropdown and Preview |
 | [Android](Android/) | 1.3 · Android 10+ | Quick Settings tile or app | Tap Voice, then Preview |
 
-**Building from source**　This repository contains three native projects. The [setup guide](docs/BUILD.md) explains how to supply the third-party models and runtime files locally. Installers and voice weights are excluded. The Windows and Android builds still need playback testing on physical devices.
+**Building from source**　This repository contains three native projects. The [setup guide](docs/BUILD.md) explains how to supply the third-party models and runtime files locally. Installers and bundled speech models are distributed through Releases, separate from the source tree. The Windows and Android builds still need playback testing on physical devices.
 
 <p align="center">
   <img src="docs/mac.png" alt="ReadSnap on macOS with Hindi and English text in the reader" width="58%" />
